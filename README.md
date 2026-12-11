@@ -42,9 +42,6 @@ Uso este GitHub para documentar meus estudos, laboratórios e anotações técni
   </a>
 </p>
 
-![vnadoti's Stats](https://github-readme-stats.vercel.app/api?username=vnadoti&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-<p><sub>As estatísticas consideram os repositórios públicos e representam atividade, não nível de proficiência.</sub></p>
-
 ## Em evolução
 - Estudando fundamentos de **redes** e **suporte técnico**
 - Montando um **home lab** com máquinas virtuais (Windows e Linux)
